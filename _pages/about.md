@@ -32,6 +32,7 @@ redirect_from:
 
 
 # 💬 News
+- *2026.10*: &nbsp;🎉🎉 Our review on lunar rover path planning has been accepted by Aerospace Science & Technology!
 - *2026.10*: &nbsp;🎉🎉 Our paper on Game-Theoretic Risk-Shaped RL has been accepted by IEEE T-NNLS!
 - *2026.09*: &nbsp;🎓🎓 I have completed my PhD oral defense. Wishing me a bright future!
 - *2025.09*: &nbsp;🎉🎉 Our paper on Uncertainty-driven active RL for EMS has been accepted by IEEE T-TE!
@@ -56,8 +57,8 @@ redirect_from:
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNNLS'26</div><img src='images/GTR2L.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Game-Theoretic Risk-Shaped Reinforcement Learning for Safe Autonomous Driving](https://arxiv.org/abs/2510.10960), **Dong Hu**, Fenqing Hu, Lidong Yang and Chao Huang.
-**IEEE Transactions on Neural Networks and Learning Systems (T-NNLS), 2026 (Accepted)**
+[Game-Theoretic Risk-Shaped Reinforcement Learning for Safe Autonomous Driving](https://ieeexplore.ieee.org/document/11793015), **Dong Hu**, Fenqing Hu, Lidong Yang and Chao Huang.
+**IEEE Transactions on Neural Networks and Learning Systems (T-NNLS), 2026**
 <a href="https://github.com/Daniel-DHu/GTR2L" target="_blank" class="btn paper-btn">
   <i class="fab fa-github"></i> Code
 </a>
@@ -104,20 +105,19 @@ redirect_from:
 # 📝 Publications 
 ## Journal
 
-- [Game-Theoretic Risk-Shaped Reinforcement Learning for Safe Autonomous Driving](https://arxiv.org/abs/2510.10960), **Dong Hu**, Fenqing Hu, Lidong Yang and Chao Huang.
-**IEEE Transactions on Neural Networks and Learning Systems (T-NNLS), 2026**
-- [Towards Multi-Task Generalization in Autonomous Navigation: a Human-in-the-Loop Adversarial Reinforcement Learning with Diffusion Policy](https://ieeexplore.ieee.org/document/11106367), **Dong Hu**, Chao Huang, Jingda Wu and Xin Yuan. **IEEE Transactions on Intelligent Transportation Systems (T-ITS), 2025**
--  [Autonomous Driving Economic Car-following Motion Strategy based on Adaptive Rollout Model-based Policy Optimization](https://ieeexplore.ieee.org/document/11083629), **Dong Hu**, Chao Huang, Jing Zhao, Yifan Zhao and Jingda Wu. **IEEE Transactions on Transportation Electrification (T-TE), 2025**
-- [Trust-Calibrated Human-in-the-Loop Reinforcement Learning for Safe and Efficient Autonomous Navigation](https://ieeexplore.ieee.org/document/11079651), **Dong Hu**, Guanzhong Zhou, Jingda Wu, Chao Huang. **IEEE Internet of Things Journal (IOT-J), 2025**
-- [“Feariosity”-Guided Reinforcement Learning for Safe and Efficient Autonomous End-to-end Navigation](https://ieeexplore.ieee.org/abstract/document/11027413), **Dong Hu**, Longfei Mo, Jingda Wu, Chao Huang. **IEEE Robotics and Automation Letters (RA-L), 2025**
-- [Uncertainty-driven Active Reinforcement Learning for Energy Management Strategy in Electrified Vehicles](https://ieeexplore.ieee.org/abstract/document/11180060), **Dong Hu**, Cheng Tian, Anh-Tu Nguyen, Chao Huang. **IEEE Transactions on Transportation Electrification (T-TE), 2025**
-- [Enhancing Data-driven Energy Management Strategy via Digital Expert Guidance for Electrified Vehicles](https://www.sciencedirect.com/science/article/pii/S0306261924025224), **Dong Hu**, Chao Huang, Jingda Wu, Henglai Wei, Dawei Pi. **Applied Energy, 2025**
-- [A transfer-based reinforcement learning collaborative energy management strategy for extended-range electric buses with cabin temperature comfort consideration](https://www.sciencedirect.com/science/article/pii/S0360544223034916), **Dong Hu**, Chao Huang, Guodong Yin, Yangmin Li, Yue Huang, Hailong Huang, Jingda Wu, Wenfei Li, Hui Xie. **Energy, 2023**
-- [An apprenticeship and reinforcement learning scheme based on expert demonstrations for energy management strategy of hybrid electric vehicle](https://www.sciencedirect.com/science/article/pii/S0306261923005913), **Dong Hu**, Hui Xie, Kang Song, Yuanyuan Zhang, Long Yan. **Applied Energy, 2023**
-- [Deep reinforcement learning based on driver experience embedding for energy management strategies in hybrid electric vehicles](https://onlinelibrary.wiley.com/doi/epdf/10.1002/ente.202200123), **Dong Hu**, Yuanyuan Zhang. **Energy Technology, 2022**
-- [Effect of spherical-convex surface texture on tribological performance of water-lubricated bearing](https://www.sciencedirect.com/science/article/abs/pii/S0301679X19300751), **Dong Hu**, Zhiwei Guo, Xin Xie, Chengqing Yuan. **Tribology International, 2019**
-- [A Novel Hydrophilic PVA Fiber Reinforced Thermoplastic Polyurethane Materials for Water-lubricated Stern Bearing](https://link.springer.com/article/10.1007/s12221-021-0013-2), **Dong Hu**, Zhiwei Guo, Tian Jun, Chengqing Yuan. **Fibers and Polymers, 2021**
-  
+- [Game-Theoretic Risk-Shaped Reinforcement Learning for Safe Autonomous Driving](https://ieeexplore.ieee.org/document/11793015), **Dong Hu**, Fenqing Hu, Lidong Yang and Chao Huang. **IEEE Transactions on Neural Networks and Learning Systems (T-NNLS)**, 2026.
+- [Towards Multi-Task Generalization in Autonomous Navigation: a Human-in-the-Loop Adversarial Reinforcement Learning with Diffusion Policy](https://ieeexplore.ieee.org/document/11106367), **Dong Hu**, Chao Huang, Jingda Wu and Xin Yuan. **IEEE Transactions on Intelligent Transportation Systems (T-ITS)**, 2025.
+-  [Autonomous Driving Economic Car-following Motion Strategy based on Adaptive Rollout Model-based Policy Optimization](https://ieeexplore.ieee.org/document/11083629), **Dong Hu**, Chao Huang, Jing Zhao, Yifan Zhao and Jingda Wu. **IEEE Transactions on Transportation Electrification (T-TE)**, 2025.
+- [Trust-Calibrated Human-in-the-Loop Reinforcement Learning for Safe and Efficient Autonomous Navigation](https://ieeexplore.ieee.org/document/11079651), **Dong Hu**, Guanzhong Zhou, Jingda Wu, Chao Huang. **IEEE Internet of Things Journal (IOT-J)**, 2025.
+- [“Feariosity”-Guided Reinforcement Learning for Safe and Efficient Autonomous End-to-end Navigation](https://ieeexplore.ieee.org/abstract/document/11027413), **Dong Hu**, Longfei Mo, Jingda Wu, Chao Huang. **IEEE Robotics and Automation Letters (RA-L)**, 2025.
+- [Uncertainty-driven Active Reinforcement Learning for Energy Management Strategy in Electrified Vehicles](https://ieeexplore.ieee.org/abstract/document/11180060), **Dong Hu**, Cheng Tian, Anh-Tu Nguyen, Chao Huang. **IEEE Transactions on Transportation Electrification (T-TE)**, 2025.
+- [Enhancing Data-driven Energy Management Strategy via Digital Expert Guidance for Electrified Vehicles](https://www.sciencedirect.com/science/article/pii/S0306261924025224), **Dong Hu**, Chao Huang, Jingda Wu, Henglai Wei, Dawei Pi. **Applied Energy**, 2025.
+- [A transfer-based reinforcement learning collaborative energy management strategy for extended-range electric buses with cabin temperature comfort consideration](https://www.sciencedirect.com/science/article/pii/S0360544223034916), **Dong Hu**, Chao Huang, Guodong Yin, Yangmin Li, Yue Huang, Hailong Huang, Jingda Wu, Wenfei Li, Hui Xie. **Energy**, 2023.
+- [An apprenticeship and reinforcement learning scheme based on expert demonstrations for energy management strategy of hybrid electric vehicle](https://www.sciencedirect.com/science/article/pii/S0306261923005913), **Dong Hu**, Hui Xie, Kang Song, Yuanyuan Zhang, Long Yan. **Applied Energy**, 2023.
+- [Deep reinforcement learning based on driver experience embedding for energy management strategies in hybrid electric vehicles](https://onlinelibrary.wiley.com/doi/epdf/10.1002/ente.202200123), **Dong Hu**, Yuanyuan Zhang. **Energy Technology**, 2022.
+- [Effect of spherical-convex surface texture on tribological performance of water-lubricated bearing](https://www.sciencedirect.com/science/article/abs/pii/S0301679X19300751), **Dong Hu**, Zhiwei Guo, Xin Xie, Chengqing Yuan. **Tribology International**, 2019.
+- [Path Planning for Lunar Surface Mobility: A Review of Methods and Challenges](https://www.sciencedirect.com/science/article/pii/S1270963826025289), Jingrui Guo, **Dong Hu**, Yuchen Chen, Kai Leung Yung and Chao Huang.
+**Aerospace Science and Technology**, 2026.
 
 ## Conference
 - [Generalizing Autonomous Navigation via Human-Guided Diffusion Policies with Adversarial Reinforcement Learning](https://ieeexplore.ieee.org/abstract/document/11423599/), **Dong Hu**, Yangyang Zhou, Fengqing Hu, Chao Huang, Jingda Wu, Andrey V Savkin, **2025 IEEE 28th International Conference on Intelligent Transportation Systems (ITSC), 2025**
@@ -136,7 +136,7 @@ redirect_from:
 
 # 📚 Academic Services
 *Journal Reviewer*
-- IEEE Transactions on Mobile Computing (T-MC), IEEE Transactions on Automation Science and Engineering (T-ASE), IEEE Robotics and Automation Letters (RA-L)
+- IEEE Transactions on Mobile Computing (T-MC), IEEE Transactions on Automation Science and Engineering (T-ASE), IEEE Robotics and Automation Letters (RA-L), IEEE Transactions on Industrial Informatics (T-II)
 - IEEE Transactions on Intelligent Transportation Systems (T-ITS), IEEE Transactions on Vehicular Technology (T-VT), IEEE Transactions on Intelligent Vehicles (T-IV)
 - Scientific Reports, Applied Energy, Energy, EAAI
 
