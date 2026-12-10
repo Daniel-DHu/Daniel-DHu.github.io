@@ -18,7 +18,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-🎓 I received my Ph.D. from the Department of Industrial and Systems Engineering at The Hong Kong Polytechnic University, under the supervision of Dr. [Chao Huang](https://www.chaohuang.net/). I also visited the Robot Perception and Learning Lab at University College London, where I worked with Prof. [Dimitrios Kanoulas](https://dkanou.github.io/).
+🎓 I received my Ph.D. from the Department of Industrial and Systems Engineering (ISE) at The Hong Kong Polytechnic University (PolyU), supervised by Prof. [Chao Huang](https://www.chaohuang.net/). As a visiting scholar, I spent a wonderful time in London working with Prof. [Dimitrios Kanoulas](https://dkanou.github.io/) at the [Robot Perception and Learning Lab](https://rpl-as-ucl.github.io/), University College London (UCL).
 
 🤖 My research lies at the intersection of robotics, physical AI, and autonomous systems. I aim to build embodied agents that can perceive, reason, learn, and act efficiently in complex physical environments.
 
