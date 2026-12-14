@@ -47,9 +47,9 @@ redirect_from:
 
 # 🔥 Highlights 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review'27</div><img src='images/WindJEPA_GIF.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/WindJEPA_GIF.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-WindJEPA: Latent World-Model Predictive Control for Powered Parafoils Under Wind Disturbances, Zhihao Zhang$^{1,\dagger}$, **Dong Hu$^{1,\dagger}$**, et al, and Hailong Huang.
+**WindJEPA**: Latent World-Model Predictive Control for Powered Parafoils Under Wind Disturbances, Zhihao Zhang$^{\dagger}$, **Dong Hu$^{\dagger}$**, et al, and Hailong Huang.
 **Under review**
 - We present WindJEPA, a JEPA-based latent world model pairing causal history encoding, explicit SO(3) integration, and training-time SIGReg regularization to implicitly infer ambient wind and stabilize multi-second parafoil rollouts without wind sensors. Deployed onboard with MPPI via sim-to-real fine-tuning, it achieves the lowest lateral RMS across all outdoor wind regimes—reducing error by over 46% in low wind and 22.4% on high-wind figure-eights—while running over 5× faster than physics-based predictive baselines.
 </div>
