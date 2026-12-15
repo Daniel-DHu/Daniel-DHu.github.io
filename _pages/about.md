@@ -47,7 +47,134 @@ redirect_from:
 
 # 🔥 Highlights 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/WindJEPA_GIF.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">Under Review</div>
+<img src='images/WindJEPA_GIF.gif' alt="WindJEPA" width="100%">
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+**WindJEPA: Latent World-Model Predictive Control for Powered Parafoils Under Wind Disturbances**<br>
+Zhihao Zhang$^{\dagger}$, **Dong Hu$^{\dagger}$**, et al., and Hailong Huang.<br>
+**Under Review**<br>
+<a href="https://elesheep-moving.github.io/WindJEPA/#" target="_blank" class="btn paper-btn">
+  <i class="fas fa-globe"></i> Project
+</a>
+
+- WindJEPA integrates causal history encoding, explicit SO(3) integration, and SIGReg regularization into a JEPA-based world model for wind-aware parafoil control without wind sensors. Combined with MPPI and sim-to-real fine-tuning, it reduces lateral tracking errors by over 46% in low wind and 22.4% in high-wind figure-eight maneuvers, while running over 5× faster than physics-based predictive baselines.
+
+</div>
+</div>
+
+
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">arXiv'26</div>
+<img src='images/SAGE.gif' alt="SAGE" width="100%">
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+**[Self-Aware Active Learning Enables Continual Improvement in Autonomous Driving](https://arxiv.org/abs/2608.29772)**<br>
+**Dong Hu**, Chao Huang, Carman K.M. Lee and Dimitrios Kanoulas.<br>
+**arXiv Preprint, 2026**
+
+- SAGE enables post-deployment continual learning through world-model-driven fear and curiosity signals. Curiosity adaptively calibrates risk thresholds to trigger on-demand expert intervention, while informative intervention trajectories facilitate targeted imitation learning, mitigating long-tail failures and enabling closed-loop continual improvement.
+
+</div>
+</div>
+
+
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">T-NNLS'26</div>
+<img src='images/GTR2L.gif' alt="Game-Theoretic Risk-Shaped RL" width="100%">
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+**[Game-Theoretic Risk-Shaped Reinforcement Learning for Safe Autonomous Driving](https://ieeexplore.ieee.org/document/11793015)**<br>
+**Dong Hu**, Fenqing Hu, Lidong Yang and Chao Huang.<br>
+**IEEE Transactions on Neural Networks and Learning Systems (T-NNLS), 2026**<br>
+<a href="https://github.com/Daniel-DHu/GTR2L" target="_blank" class="btn paper-btn">
+  <i class="fab fa-github"></i> Code
+</a>
+
+- This framework integrates a multi-level game-theoretic world model with risk-shaped reinforcement learning for interactive autonomous driving. Uncertainty-adaptive rollouts and an uncertainty-aware barrier mechanism enable proactive risk assessment and constrained policy optimization under epistemic and aleatory uncertainties.
+
+</div>
+</div>
+
+
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">T-ITS'25</div>
+<img src='images/frame_HardP.png' alt="Hard-P" width="100%">
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+**[Towards Multi-Task Generalization in Autonomous Navigation: a Human-in-the-Loop Adversarial Reinforcement Learning with Diffusion Policy](https://ieeexplore.ieee.org/document/11106367)**<br>
+**Dong Hu**, Chao Huang, Jingda Wu and Xin Yuan.<br>
+**IEEE Transactions on Intelligent Transportation Systems (T-ITS), 2025**
+
+- Hard-P integrates human-in-the-loop guidance, adversarial reinforcement learning, and diffusion policies to improve multi-task generalization. Human guidance stabilizes online diffusion policy optimization and accelerates convergence, while adversarial training enhances robustness and adaptability across dynamic navigation tasks.
+
+</div>
+</div>
+
+
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">RA-L'25</div>
+<img src='images/FogRL.gif' alt="Feariosity-Guided RL" width="100%">
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+**[“Feariosity”-Guided Reinforcement Learning for Safe and Efficient Autonomous End-to-end Navigation](https://ieeexplore.ieee.org/abstract/document/11027413)**<br>
+**Dong Hu**, Longfei Mo, Jingda Wu and Chao Huang.<br>
+**IEEE Robotics and Automation Letters (RA-L), 2025**
+
+- Inspired by biological exploration mechanisms, the proposed Feariosity model integrates fear and curiosity into reinforcement learning. A novel policy constraint and experience replay mechanism balance risk avoidance and exploratory behavior for safe and efficient autonomous navigation.
+
+</div>
+</div>
+
+
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">IoT-J'25</div>
+<img src='images/frame_TCHIL.png' alt="Trust-Calibrated HIL-RL" width="100%">
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+**[Trust-Calibrated Human-in-the-Loop Reinforcement Learning for Safe and Efficient Autonomous Navigation](https://ieeexplore.ieee.org/document/11079651)**<br>
+**Dong Hu**, Guanzhong Zhou, Jingda Wu and Chao Huang.<br>
+**IEEE Internet of Things Journal (IoT-J), 2025**
+
+- A trust-calibrated human-in-the-loop reinforcement learning framework addresses unreliable human guidance during policy learning. By calibrating trust in human interventions, it mitigates training instability caused by incorrect guidance and promotes safe and efficient autonomous navigation.
+
+</div>
+</div>
+
+
+<div class='paper-box'>
+<div class='paper-box-image'><div>
+<div class="badge">T-TE'25</div>
+<img src='images/frame_MBPO.png' alt="AR-MBPO" width="100%">
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+**[Autonomous Driving Economic Car-following Motion Strategy based on Adaptive Rollout Model-based Policy Optimization](https://ieeexplore.ieee.org/document/11083629)**<br>
+**Dong Hu**, Chao Huang, Jing Zhao, Yifan Zhao and Jingda Wu.<br>
+**IEEE Transactions on Transportation Electrification (T-TE), 2025**<br>
+<a href="https://github.com/Daniel-DHu/RL-Eco-follower" target="_blank" class="btn paper-btn">
+  <i class="fab fa-github"></i> Code
+</a>
+
+- AR-MBPO enables energy-efficient car-following through an error-aware ensemble dynamics model and adaptive branched rollouts, improving sample efficiency and policy optimization for autonomous electric vehicle motion planning.
+
+</div>
+</div>
+
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/WindJEPA_GIF.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **WindJEPA**: Latent World-Model Predictive Control for Powered Parafoils Under Wind Disturbances, Zhihao Zhang$^{\dagger}$, **Dong Hu$^{\dagger}$**, et al, and Hailong Huang.
 **Under review**
@@ -110,7 +237,7 @@ redirect_from:
 </a>
 -  We propose an adaptive rollout model-based policy optimization (AR-MBPO) algorithm tailored for car-following motion planning in autonomous electric vehicles. The algorithm improves overall performance by incorporating ans error-aware ensemble environment model and leveraging branched rollouts for efficient sample collection and policy optimization.
 </div>
-</div>
+</div> -->
 
 
 # 📝 Publications 
