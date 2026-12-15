@@ -51,8 +51,8 @@ redirect_from:
 <div class='paper-box-text' markdown="1">
 **WindJEPA**: Latent World-Model Predictive Control for Powered Parafoils Under Wind Disturbances, Zhihao Zhang$^{\dagger}$, **Dong Hu$^{\dagger}$**, et al, and Hailong Huang.
 **Under review**
-<a href="https://elesheep-moving.github.io/WindJEPA/#analysis" target="_blank" class="btn paper-btn">
-  <i class="fas fa-globe"></i> Project Page
+<a href="https://elesheep-moving.github.io/WindJEPA/#" target="_blank" class="btn paper-btn">
+  <i class="fas fa-globe"></i> Project
 </a>
 - We present WindJEPA, a JEPA-based latent world model pairing causal history encoding, explicit SO(3) integration, and training-time SIGReg regularization to implicitly infer ambient wind and stabilize multi-second parafoil rollouts without wind sensors. Deployed onboard with MPPI via sim-to-real fine-tuning, it achieves the lowest lateral RMS across all outdoor wind regimes—reducing error by over 46% in low wind and 22.4% on high-wind figure-eights—while running over 5× faster than physics-based predictive baselines.
 </div>
